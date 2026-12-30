@@ -1,0 +1,20 @@
+##[general]
+
+B:early_fade_out_elements = 'true';
+B:fade_out_loading_screen = 'true';
+B:allow_universal_layouts = 'false';
+B:wait_for_textures_in_loading = 'true';
+S:early_loading_window_title = 'MGZCraft - NeoSpawn';
+S:early_loading_background_texture_path = '/config/fancymenu/assets/telas/inicio.jpg';
+B:early_loading_background_preserve_aspect_ratio = 'true';
+S:early_loading_background_color = '#0B0E14';
+B:early_loading_hide_logo = 'true';
+S:early_loading_bar_background_texture_path = '/config/fancymenu/assets/telas/barra_fundo.png';
+S:early_loading_bar_progress_texture_path = '/config/fancymenu/assets/telas/barra_cheia.png';
+I:early_loading_bar_width = '300';
+I:early_loading_bar_height = '8';
+B:early_loading_bar_show_text = 'true';
+S:early_loading_bar_text = '{progress}%  -  {phase}';
+S:early_loading_bar_text_color = '#D6A83E';
+F:early_loading_bar_text_scale = '0.75';
+B:early_loading_hide_logger = 'true';

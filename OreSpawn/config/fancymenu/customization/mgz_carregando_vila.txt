@@ -1,0 +1,178 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = %fancymenu:universal_layout%
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1798502400000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  universal_layout_whitelist = connect_screen;receiving_level_screen;level_loading_screen;
+  [loading_requirement_container_meta:mgz-cond-vila] = [groups:][instances:mgz-minuto-vila;]
+  [loading_requirement:fancymenu_visibility_requirement_is_realtime_minute][requirement_mode:if][req_id:mgz-minuto-vila] = 2,8,14,20,26,32,38,44,50,56
+}
+
+menu_background {
+  image_path = [source:local]/config/fancymenu/assets/telas/vila.jpg
+  slide = false
+  repeat_texture = false
+  parallax = false
+  background_type = image
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+scroll_list_customization {
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+element {
+  element_type = image
+  instance_identifier = mgz-painel-info
+  anchor_point = top-left
+  x = 8
+  y = 8
+  width = 150
+  height = 62
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/telas/painel.png
+  nine_slice_texture = true
+  nine_slice_texture_border_x = 4
+  nine_slice_texture_border_y = 4
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = mgz-cabecalho
+  anchor_point = top-left
+  x = 12
+  y = 11
+  width = 144
+  height = 8
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  source = &7DIMENSÕES DO ORESPAWN
+  source_mode = direct
+  shadow = true
+  scale = 0.6
+  base_color = #FFFFFFFF
+  text_border = 0
+  line_spacing = 1
+  enable_scrolling = false
+  auto_line_wrapping = true
+  parse_markdown = false
+  interactable = false
+}
+
+element {
+  element_type = image
+  instance_identifier = mgz-icone
+  anchor_point = top-left
+  x = 13
+  y = 19
+  width = 14
+  height = 14
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  source = [source:location]orespawn:textures/item/rainbow_ant_spawn_egg.png
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = mgz-titulo
+  anchor_point = top-left
+  x = 30
+  y = 20
+  width = 124
+  height = 14
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  source = &eVILA
+  source_mode = direct
+  shadow = true
+  scale = 1.2
+  base_color = #FFFFFFFF
+  text_border = 0
+  line_spacing = 1
+  enable_scrolling = false
+  auto_line_wrapping = true
+  parse_markdown = false
+  interactable = false
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = mgz-descricao
+  anchor_point = top-left
+  x = 12
+  y = 37
+  width = 144
+  height = 30
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  source = &7Como ir: &fclique numa Formiga Arco-íris\n&7Lá: &faldeias, robôs e o Jeffery\n&cPerigo: &fé a casa do Mobzilla
+  source_mode = direct
+  shadow = true
+  scale = 0.7
+  base_color = #FFFFFFFF
+  text_border = 0
+  line_spacing = 1
+  enable_scrolling = false
+  auto_line_wrapping = true
+  parse_markdown = false
+  interactable = false
+}
+
+element {
+  element_type = image
+  instance_identifier = mgz-painel-dica
+  anchor_point = bottom-centered
+  x = -150
+  y = -30
+  width = 300
+  height = 27
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/telas/painel.png
+  nine_slice_texture = true
+  nine_slice_texture_border_x = 4
+  nine_slice_texture_border_y = 4
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = mgz-dica
+  anchor_point = bottom-centered
+  x = -142
+  y = -27
+  width = 286
+  height = 24
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  source = {"placeholder":"randomtext","values":{"source":"/config/fancymenu/assets/telas/dicas.txt","interval":"7"}}
+  source_mode = direct
+  shadow = true
+  scale = 0.75
+  base_color = #FFFFFFFF
+  text_border = 0
+  line_spacing = 1
+  enable_scrolling = false
+  auto_line_wrapping = true
+  parse_markdown = false
+  interactable = false
+}
+

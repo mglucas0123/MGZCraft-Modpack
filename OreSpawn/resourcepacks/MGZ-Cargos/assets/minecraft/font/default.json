@@ -1,0 +1,427 @@
+{
+ "providers": [
+  {
+   "file": "beautiful_ranks:candy.png",
+   "chars": [
+    "\ue04b"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:ultimate.png",
+   "chars": [
+    "\ue04c"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:royal.png",
+   "chars": [
+    "\ue04d"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:zilla.png",
+   "chars": [
+    "\ue04e"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:queen.png",
+   "chars": [
+    "\ue04f"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:king.png",
+   "chars": [
+    "\ue050"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:mgz.png",
+   "chars": [
+    "\ue051"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:ajudante.png",
+   "chars": [
+    "\ue048"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:supervisor.png",
+   "chars": [
+    "\ue049"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:gestor.png",
+   "chars": [
+    "\ue04a"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:owner.png",
+   "chars": [
+    "\ue023"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:owner_icon.png",
+   "chars": [
+    "\ue024"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:admin.png",
+   "chars": [
+    "\ue025"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:admin_icon.png",
+   "chars": [
+    "\ue026"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:manager.png",
+   "chars": [
+    "\ue027"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:manager_icon.png",
+   "chars": [
+    "\ue028"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:dev.png",
+   "chars": [
+    "\ue029"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:dev_icon.png",
+   "chars": [
+    "\ue02a"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:builder.png",
+   "chars": [
+    "\ue02b"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:builder_icon.png",
+   "chars": [
+    "\ue02c"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:graphiste.png",
+   "chars": [
+    "\ue02d"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:graphiste_icon.png",
+   "chars": [
+    "\ue02e"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:mod.png",
+   "chars": [
+    "\ue02f"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:mod_icon.png",
+   "chars": [
+    "\ue030"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:helper.png",
+   "chars": [
+    "\ue031"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:helper_icon.png",
+   "chars": [
+    "\ue032"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:staff.png",
+   "chars": [
+    "\ue033"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:staff_icon.png",
+   "chars": [
+    "\ue034"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:vip.png",
+   "chars": [
+    "\ue035"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:vip_icon.png",
+   "chars": [
+    "\ue036"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:vip_plus.png",
+   "chars": [
+    "\ue037"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:vip_plus_icon.png",
+   "chars": [
+    "\ue038"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:mvp.png",
+   "chars": [
+    "\ue039"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:mvp_icon.png",
+   "chars": [
+    "\ue03a"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:mvp_plus.png",
+   "chars": [
+    "\ue03b"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:mvp_plus_icon.png",
+   "chars": [
+    "\ue03c"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:player.png",
+   "chars": [
+    "\ue03d"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:player_icon.png",
+   "chars": [
+    "\ue03e"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:ytb.png",
+   "chars": [
+    "\ue03f"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:ytb_icon.png",
+   "chars": [
+    "\ue040"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:ytb_v2.png",
+   "chars": [
+    "\ue041"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:twitch.png",
+   "chars": [
+    "\ue042"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:twitch_icon.png",
+   "chars": [
+    "\ue043"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:twitch_v2.png",
+   "chars": [
+    "\ue044"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:tiktok.png",
+   "chars": [
+    "\ue045"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:tiktok_icon.png",
+   "chars": [
+    "\ue046"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  },
+  {
+   "file": "beautiful_ranks:tiktok_v2.png",
+   "chars": [
+    "\ue047"
+   ],
+   "height": 8,
+   "ascent": 8,
+   "type": "bitmap"
+  }
+ ]
+}

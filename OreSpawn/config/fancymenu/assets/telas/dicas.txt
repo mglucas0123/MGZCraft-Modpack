@@ -1,0 +1,29 @@
+&6Guia OreSpawn: &fjunte um livro com qualquer minério de ovo na bancada. É o seu manual dentro do jogo.
+&6Dimensões: &fnão existe portal. Clique num bichinho com a mão VAZIA e ele leva você.
+&6Voltar: &fna dimensão, clique num bicho do mesmo tipo. Você volta ao mundo normal na mesma X/Z.
+&6Pets: &fdomados a até 24 blocos viajam junto, se não estiverem sentados nem na guia.
+&6Formigueiros: &fformigas e cupins saem dos ninhos na superfície quando não está chovendo.
+&6Cristal: &fesvazie o inventário e a armadura num baú ANTES de clicar no Cupim.
+&6Minérios de ovo: &fpedra com um ovo desenhado, entre Y 50 e 127. Comuns em morros e montanhas.
+&6Chocar: &fminério de ovo + balde d'água na bancada vira o ovo da criatura. O balde volta.
+&6Chefes: &fO Rei, A Rainha e o Mobzilla levam no máximo 750 de dano por golpe.
+&6Partes de chefe: &f9 partes fazem o minério inteiro. Chocar um chefe perto de casa é perder a casa.
+&6Big Bertha: &fcada balançada acerta até 9 blocos à frente.
+&6Espada do Guardião Real: &fcada balançada acerta até 10 blocos à frente.
+&6Picareta Suprema: &fEficiência V e Fortuna V embutidas, e às vezes acha lingotes e gemas extras.
+&6Arco Supremo: &fnão precisa de flechas e sempre atira com força total.
+&6Maçãs domam: &fGazela, Esquilo, Avestruz, Velocirraptor e Camarassauro.
+&6Namorada: &fdome com uma papoula. &6Namorado: &fdome com carne assada.
+&6Príncipe: &fcresce em três fases. Dê carne para crescer mais rápido e monte quando adulto.
+&6Dragãozinho: &fdê um diamante e ele vira um Dragão que você pode montar.
+&6Gaiola de Criaturas: &fjogue numa criatura para prendê-la. Clique num bloco para soltar.
+&6Fragmento do Zelador: &fbata numa criatura com ele e ela nunca mais some.
+&6Miner's Dream: &fcava um túnel grande e iluminado e deixa os minérios aparecendo.
+&6Fita Adesiva: &fsegure uma ferramenta gasta e clique: conserta 1/6 dela, 6 vezes.
+&6Árvore Duplicadora: &fcopia os blocos colocados ao lado da base dela.
+&6Repelentes: &fa tocha afasta creepers e o outro afasta Krakens, num raio de 20 blocos.
+&cPerigo: &fnão olhe para o Ceifador do End. E o olhar do Basilisco deixa você lento.
+&cPerigo: &fo Kraken agarra você e solta lá de Y 200.
+&cPerigo: &fo Criminoso rouba armadura e itens. Mate-o para recuperar tudo.
+&bReceitas: &fcom o mouse sobre um item, R mostra como fazer e U mostra onde usar.
+&bShaders: &faperte K para escolher um. Vêm desligados para não pesar em PC fraco.

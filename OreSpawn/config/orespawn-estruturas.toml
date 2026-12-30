@@ -1,0 +1,10 @@
+#OreSpawn Reborn: estruturas do original
+[estruturas]
+	#Não gera as 14 estruturas do original no mundo normal (DisableOverworldDungeons do OreSpawn 1.7.10).
+	#Vale para chunks novos; o que já foi gerado fica.
+	desativarEstruturasMundoNormal = false
+	#Não gera as estruturas do original nas dimensões (End, Utopia, Mineração, Vila, Ilhas, Cristal).
+	#Vale para chunks novos; o que já foi gerado fica.
+	desativarEstruturasDimensoes = false
+	#Não gera o labirinto de bedrock em y=25 de cada chunk da dimensão de Cristal (CrystalMaze do original).
+	desativarLabirintoDeCristal = false

@@ -1,0 +1,28 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bemvindo_ao_mgz"
+	group: "2775B70EF512680D"
+	icon: {
+		id: "minecraft:book"
+	}
+	id: "3008B7C5F64B1521"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		id: "7F111980317756B0"
+		rewards: [{
+			id: "47DABFB9B34F1AB8"
+			type: "xp_levels"
+			xp_levels: 10
+		}]
+		shape: "gear"
+		tasks: [{
+			id: "450935E2D71FF5DA"
+			type: "checkmark"
+		}]
+		x: 0.5d
+		y: 2.5d
+	}]
+}

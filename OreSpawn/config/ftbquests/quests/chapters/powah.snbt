@@ -1,0 +1,23 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "powah"
+	group: "7A4F19D5F3C04551"
+	icon: {
+		id: "powah:book"
+	}
+	id: "3E60D0539F366AED"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [{
+		id: "13313ABA3C440E1C"
+		tasks: [{
+			id: "231D104C4650140A"
+			item: { count: 1, id: "pneumaticcraft:ingot_iron_compressed" }
+			type: "item"
+		}]
+		x: -0.5d
+		y: -1.0d
+	}]
+}

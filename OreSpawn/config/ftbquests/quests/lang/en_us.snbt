@@ -1,0 +1,43 @@
+{
+	chapter.125D62A4E8ABA60C.title: "PneumaticCraft"
+	chapter.3008B7C5F64B1521.title: "Bem-Vindo ao MGZCraft"
+	chapter.3E60D0539F366AED.title: "Powah"
+	chapter.46F3AA3814093F4F.title: "Industrial Foregoing"
+	chapter.46F490D27ADA7A7E.title: "Just Dire Things"
+	chapter.6930E7D4922B128A.title: "Mekanism"
+	chapter_group.2775B70EF512680D.title: "Nosso Servidor"
+	chapter_group.7A4F19D5F3C04551.title: "Tech"
+	quest.0FFD0DFE091FC92B.quest_desc: ["Para craftar o ferricore, basta posicionar um bloco de ferro colado no primogel goo. Espere ele ser consumido pelo goo e após isso será gerado o ferricore, basta quebrá-lo."]
+	quest.0FFD0DFE091FC92B.quest_subtitle: "Mecânica importante do mod"
+	quest.2448DA688959ED5A.quest_desc: ["Bloco de blaze ember."]
+	quest.2448DA688959ED5A.quest_subtitle: "Carvão melhor³"
+	quest.2877F9136154B04C.quest_desc: ["Bloco de voidflame coal... você já entendeu né?"]
+	quest.2877F9136154B04C.quest_subtitle: "Melhor carvão"
+	quest.2A1FA1B004B74C3C.quest_desc: ["Não preciso falar mais sobre como usar né?"]
+	quest.2A1FA1B004B74C3C.quest_subtitle: "Goo Tier 3"
+	quest.2BD2B9530B3465B1.quest_desc: ["Mesma forma de craftar o Ferricore. Basta usar um bloco de carvão."]
+	quest.2BD2B9530B3465B1.quest_subtitle: "Carvão melhor"
+	quest.3359997EE7299F0C.quest_desc: ["O começo do mod é o primogel goo. Basta fazer um e posicioná-lo no chão, após ative-o clicando nele com algum dos itens que aparecem na sua superfície."]
+	quest.3359997EE7299F0C.quest_subtitle: "Goo Tier 1"
+	quest.3792D8106AFFB1A2.quest_desc: ["Mesmo caso do ferricore. O que muda é que para este aqui você vai usar bloco de ouro."]
+	quest.3792D8106AFFB1A2.quest_subtitle: "Já pegou a mecânica"
+	quest.37EEC77E2359ABDB.quest_desc: ["As armaduras e ferramentas de Celestigem e Eclipse usam energia ao inves de durabilidade e elas possuem upgrades, a base desses upgrades é esse item."]
+	quest.37EEC77E2359ABDB.quest_subtitle: "Upgrades people, upgrades."
+	quest.37EEC77E2359ABDB.title: "UPGRADES"
+	quest.3FE3382C833504C6.quest_desc: ["Como já leram, o Just Dire Things possui muitas máquinas com mecânicas únicas. Vale a pena dar uma olhada nele se tiver tempo."]
+	quest.3FE3382C833504C6.quest_subtitle: "Esse mod possui muitas máquinas"
+	quest.40286D7BC777A85C.quest_desc: ["Mesma mecânica do primeiro, o que muda nesse aqui são os itens usados para ativá-lo"]
+	quest.40286D7BC777A85C.quest_subtitle: "Goo Tier 2"
+	quest.4D04FD39D69AF54D.quest_subtitle: "Goo Tier 3"
+	quest.763EBDB706E1A7AC.quest_desc: ["Neste caso, o bloco que você usa é um de diamante."]
+	quest.763EBDB706E1A7AC.quest_subtitle: "Quase zerando o mod já"
+	quest.7914CAE92A826BD9.quest_desc: ["Para craftar esse, você usa um bloco de primal coal."]
+	quest.7914CAE92A826BD9.quest_subtitle: "Carvão melhor²"
+	quest.7F111980317756B0.quest_desc: ["&l&dMGZCraft&r é uma rede de servidores. Esse em específico tem foco no mod Orespawn, mas não qualquer orespawn. É um sucessor espiritual feito inteiramente por nós mesmos!!"]
+	quest.7F111980317756B0.quest_subtitle: "Eu, você, nós somos MGZ"
+	quest.7F111980317756B0.title: "O que é MGZ?"
+	quest.7F8F884AB6BEA6F1.quest_desc: ["Bloco de netherite. Eu sei, é foda né?"]
+	quest.7F8F884AB6BEA6F1.quest_subtitle: "Zerou, nem foi difícil né?"
+	task.450935E2D71FF5DA.title: "Agora eu sei"
+	task.613FD1AC262CE68C.title: "Máquinas"
+}

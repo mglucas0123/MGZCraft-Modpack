@@ -1,0 +1,29 @@
+#OreSpawn Reborn
+[criaturas]
+	#Chefes (Mothra, Mobzilla, Kraken, Breu Total...) podem nascer sozinhos no mundo
+	chefesNaturais = true
+	#Só 1 em cada N tentativas de nascer um chefe dá certo. Maior = mais raro.
+	# Default: 25
+	# Range: 1 ~ 10000
+	raridadeChefes = 25
+	#Monstros do mod nascem sozinhos no mundo normal (as dimensões do mod não são afetadas)
+	monstrosNaturais = true
+
+#Mobzilla natural (só na dimensão Vila): pontos sorteados nos chunks novos, como a árvore do Rei
+[mobzilla]
+	#Cada chunk novo da dimensão Vila tem 1 em N de virar um ponto do Mobzilla (o Rei: ~1 em 10.000)
+	# Default: 7000
+	# Range: 1 ~ 1000000
+	chancePorChunk = 7000
+	#Não acorda um ponto se já houver um Mobzilla vivo a esta distância (blocos)
+	# Default: 1000
+	# Range: 0 ~ 100000
+	raioVivo = 1000
+	#Depois que um Mobzilla morre, a região (raioVivo) descansa estes dias de jogo sem outro natural
+	# Default: 7
+	# Range: 0 ~ 3650
+	diasDescanso = 7
+	#O ponto acorda à noite quando um jogador chega a esta distância (blocos)
+	# Default: 48
+	# Range: 8 ~ 512
+	raioAcordar = 48

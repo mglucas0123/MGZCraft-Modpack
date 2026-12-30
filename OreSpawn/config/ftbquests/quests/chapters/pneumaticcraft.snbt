@@ -1,0 +1,14 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pneumaticcraft"
+	group: "7A4F19D5F3C04551"
+	icon: {
+		id: "pneumaticcraft:air_compressor"
+	}
+	id: "125D62A4E8ABA60C"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [ ]
+}

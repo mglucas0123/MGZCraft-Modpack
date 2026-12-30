@@ -1,0 +1,8 @@
+#OreSpawn Reborn: extras das criaturas que o original não tinha (desligados = igual ao original)
+[criaturas]
+	#Mostra a barra de vida dos chefes (Rei, Rainha, Mobzilla, Kraken...). O OreSpawn 1.7.10 não tinha.
+	barrasDeChefe = false
+	#Com as barras ligadas, escurece a tela perto dos chefes com 800+ de vida.
+	escurecerTelaChefes = false
+	#BoyfriendBroMode do OreSpawn 1.7.10 (padrão desligado): o Namorado fala metade das vezes, diz "bb_happy" quando feliz e morre calado.
+	modoBroNamorado = false

@@ -1,0 +1,127 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = drippy_loading_overlay
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1798502400000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  image_path = [source:local]/config/fancymenu/assets/telas/inicio.jpg
+  slide = false
+  repeat_texture = false
+  parallax = false
+  background_type = image
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+scroll_list_customization {
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mojang_logo
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = progress_bar
+  is_hidden = true
+}
+
+element {
+  element_type = image
+  instance_identifier = mgz-painel-dica
+  anchor_point = bottom-centered
+  x = -150
+  y = -84
+  width = 300
+  height = 32
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/telas/painel.png
+  nine_slice_texture = true
+  nine_slice_texture_border_x = 4
+  nine_slice_texture_border_y = 4
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = mgz-dica
+  anchor_point = bottom-centered
+  x = -142
+  y = -81
+  width = 286
+  height = 28
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  source = {"placeholder":"randomtext","values":{"source":"/config/fancymenu/assets/telas/dicas.txt","interval":"7"}}
+  source_mode = direct
+  shadow = true
+  scale = 0.8
+  base_color = #FFFFFFFF
+  text_border = 0
+  line_spacing = 1
+  enable_scrolling = false
+  auto_line_wrapping = true
+  parse_markdown = false
+  interactable = false
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = mgz-barra
+  anchor_point = bottom-centered
+  x = -150
+  y = -44
+  width = 300
+  height = 8
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  bar_texture = [source:local]/config/fancymenu/assets/telas/barra_cheia.png
+  background_texture = [source:local]/config/fancymenu/assets/telas/barra_fundo.png
+  direction = right
+  value_mode = percentage
+  progress_source = {"placeholder":"game_loading_progress"}
+  smooth_filling_animation = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = mgz-porcento
+  anchor_point = bottom-centered
+  x = -12
+  y = -33
+  width = 40
+  height = 12
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  source = &6{"placeholder":"game_loading_progress"}%
+  source_mode = direct
+  shadow = true
+  scale = 0.8
+  base_color = #FFFFFFFF
+  text_border = 0
+  line_spacing = 1
+  enable_scrolling = false
+  auto_line_wrapping = true
+  parse_markdown = false
+  interactable = false
+}
+
