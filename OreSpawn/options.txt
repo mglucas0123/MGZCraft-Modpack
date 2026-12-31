@@ -6,7 +6,7 @@ entityDistanceScaling:1.0
 entityShadows:true
 forceUnicodeFont:false
 japaneseGlyphVariants:false
-fov:0.0
+fov:0.25
 fovEffectScale:1.0
 darknessEffectScale:1.0
 glintSpeed:0.5
@@ -15,14 +15,14 @@ prioritizeChunkUpdates:0
 fullscreen:false
 gamma:0.5
 graphicsMode:0
-guiScale:0
+guiScale:2
 maxFps:120
 mipmapLevels:0
 narrator:0
 particles:1
 reducedDebugInfo:false
 renderClouds:"false"
-renderDistance:11
+renderDistance:12
 simulationDistance:10
 screenEffectScale:1.0
 soundDevice:""
@@ -65,7 +65,7 @@ overrideHeight:0
 chatHeightFocused:1.0
 chatDelay:0.0
 chatHeightUnfocused:0.4375
-chatScale:0.7056338028169014
+chatScale:1.0
 chatWidth:1.0
 notificationDisplayTime:1.0
 useNativeTransport:true
@@ -435,8 +435,8 @@ key_pneumaticcraft.armor.upgrade.block_tracker.module.hackables:key.keyboard.unk
 key_pneumaticcraft.armor.upgrade.scuba:key.keyboard.unknown
 key_pneumaticcraft.armor.upgrade.jet_boots.module.builder_mode:key.keyboard.unknown
 key_pneumaticcraft.armor.upgrade.block_tracker.module.end_portal:key.keyboard.unknown
-soundCategory_master:1.0
-soundCategory_music:0.0
+soundCategory_master:0.6
+soundCategory_music:0.05
 soundCategory_record:1.0
 soundCategory_weather:1.0
 soundCategory_block:1.0

@@ -1,6 +1,6 @@
 {
-  "revision": "d4f28a0760fecf13a10fa5e908694877ec301685",
-  "generated_at": "2026-12-30T14:22:43Z",
+  "revision": "63fd59b4b90dc13a8f8506cd70cd6a8379ac7478",
+  "generated_at": "2026-12-31T01:47:33Z",
   "base_url": "https://raw.githubusercontent.com/mglucas0123/MGZCraft-Modpack/main/OreSpawn",
   "tracked": [
     "config",
@@ -12,8 +12,8 @@
   ],
   "files": {
     "options.txt": {
-      "sha1": "0c6250a2a6dc8b6ddf8ffb1c40b3487347ad4d5e",
-      "size": 21240
+      "sha1": "ec46c0214dcf6319d5dbe67709273ccc00b7391c",
+      "size": 21227
     },
     "servers.dat": {
       "sha1": "5e8f10f9ea87d95d9624eae8e7d16a410002cf70",
@@ -2576,8 +2576,8 @@
       "size": 270
     },
     "config/jei/jei-client.ini": {
-      "sha1": "91c78b4d2f08fe2907d4c67ea8e7aa5b55d47e1b",
-      "size": 9749
+      "sha1": "7fd4db748b09f806fa910b87c422d23d38498d88",
+      "size": 9750
     },
     "config/jei/jei-colors.ini": {
       "sha1": "46f80e4857aa8f8d9b0928e107c4391d54b3b313",
@@ -2604,8 +2604,8 @@
       "size": 303
     },
     "config/jei/client/jei-client.ini": {
-      "sha1": "ba0d0dcd5ae6e7f55d49ec3d01052152cd2c8164",
-      "size": 17000
+      "sha1": "0b3e18a17a902224249766977152c3d3b6b09925",
+      "size": 17001
     },
     "config/jei/client/jei-colors.ini": {
       "sha1": "1044f6310eb4e62253c9d9e1ba3a9313599b310e",
@@ -2624,8 +2624,8 @@
       "size": 7028
     },
     "config/jei/client/default/jei-client.ini": {
-      "sha1": "4920613ec2328b4b11b2fc10427c6ad4ae302d17",
-      "size": 16999
+      "sha1": "c1dd6b0ff76dc5f42e386231bae6bca85963f6a8",
+      "size": 17000
     },
     "config/jei/client/default/jei-colors.ini": {
       "sha1": "1044f6310eb4e62253c9d9e1ba3a9313599b310e",
@@ -3219,10 +3219,6 @@
       "sha1": "5bbb863354cad0460293fa7e55c76d1324550b41",
       "size": 1222829
     },
-    "mods/decocraft-3.0.11-1.21.1-neoforge.jar": {
-      "sha1": "6704940aa352d1acf3cf9362e5ef8dd4e65b563c",
-      "size": 93170262
-    },
     "mods/deeperdarker-neoforge-1.21.1-1.4.1.jar": {
       "sha1": "b6094adde68bd4b909bc75c64901e1f3fb99ad8f",
       "size": 3906057
@@ -3463,9 +3459,9 @@
       "sha1": "1253984011719f6b2f34836b68c0fd0bfbba96dd",
       "size": 347841
     },
-    "mods/mgz-conta-neoforge-1.21.1-1.0.0.jar": {
-      "sha1": "b0e28930be8d9fac1666a8e14f02193727eb49be",
-      "size": 130704
+    "mods/mgz-conta-neoforge-1.21.1-1.1.0.jar": {
+      "sha1": "405466f0cc01ba67852a8249b1cdfbdee9092251",
+      "size": 131346
     },
     "mods/mgz-guardiao-neoforge-1.21.1-1.1.0.jar": {
       "sha1": "139ebc78cc0f318e4e1e69c70db9541f1ccb8ed7",
@@ -3474,6 +3470,10 @@
     "mods/mgz-horizonte-neoforge-1.21.1-0.3.0.jar": {
       "sha1": "bfb6df850e57596a43d58b2033c48a63709381df",
       "size": 149719
+    },
+    "mods/mgz-social-neoforge-1.21.1-1.0.0.jar": {
+      "sha1": "f3e9616330c6baa4f464ae7370c7353dec85fe84",
+      "size": 327202
     },
     "mods/mob_grinding_utils-1.1.10+mc1.21.1.jar": {
       "sha1": "3dffde016ec61eb3961453e7142c85d11a4f4127",
