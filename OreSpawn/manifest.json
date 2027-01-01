@@ -1,6 +1,6 @@
 {
-  "revision": "63fd59b4b90dc13a8f8506cd70cd6a8379ac7478",
-  "generated_at": "2026-12-31T01:47:33Z",
+  "revision": "4a9b1169e7c575a482d3b9880780a236b3fa6ebe",
+  "generated_at": "2027-01-01T16:23:03Z",
   "base_url": "https://raw.githubusercontent.com/mglucas0123/MGZCraft-Modpack/main/OreSpawn",
   "tracked": [
     "config",
@@ -3207,6 +3207,10 @@
       "sha1": "b6252039445978a742f439fc398f2a198b86bd4e",
       "size": 256086
     },
+    "mods/create-1.21.1-6.0.10.jar": {
+      "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
+      "size": 19123767
+    },
     "mods/cupboard-1.21.1-4.4.jar": {
       "sha1": "2a2edafd91e922b76ef976a7edefa66f3aaa6f5f",
       "size": 30530
@@ -3463,9 +3467,9 @@
       "sha1": "405466f0cc01ba67852a8249b1cdfbdee9092251",
       "size": 131346
     },
-    "mods/mgz-guardiao-neoforge-1.21.1-1.1.0.jar": {
-      "sha1": "139ebc78cc0f318e4e1e69c70db9541f1ccb8ed7",
-      "size": 180447
+    "mods/mgz-guardiao-neoforge-1.21.1-1.6.0.jar": {
+      "sha1": "68bf5eb5459779cce939eeaeb35dd87081be317b",
+      "size": 322643
     },
     "mods/mgz-horizonte-neoforge-1.21.1-0.3.0.jar": {
       "sha1": "bfb6df850e57596a43d58b2033c48a63709381df",
@@ -3615,9 +3619,9 @@
       "sha1": "0eb37edb7f54b0a1790ce0c40f92fd86e3adaa1b",
       "size": 478719
     },
-    "mods/silent-gear-1.21.1-neoforge-4.2.7.jar": {
-      "sha1": "8b34861d2cfebd79c75bdd7e4dd07a212322cc25",
-      "size": 3171636
+    "mods/silent-gear-1.21.1-neoforge-4.2.9.jar": {
+      "sha1": "9888352357af9d0ee83f8d5d1bf573d510ff9ce4",
+      "size": 3189330
     },
     "mods/silent-lib-1.21.1-neoforge-10.6.0.jar": {
       "sha1": "991055113a165bef7d0b620c091165d55f7dbb24",
